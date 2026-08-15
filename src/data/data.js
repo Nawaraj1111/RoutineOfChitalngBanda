@@ -92,7 +92,7 @@ export const news = [
 ];
 
 export const attractions = [
-  { key: "ashoka", title: "Ashoka Chaitya", subtitle: "Ancient stone stupa 2,000+ years old", img: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=600", emoji: "🛕" },
+  { key: "ashoka", title: "Ashoka Chaitya", subtitle: "Ancient stone stupa 2,000+ years old", img: "images/ashoka-chaitya.jpg", emoji: "🛕" },
   { key: "satdhara", title: "Satdhara (Seven Taps)", subtitle: "Historic stone water spouts", img: "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=600", emoji: "💧" },
   { key: "pear", title: "Pear Garden", subtitle: "1,000+ organic pear trees", img: "https://images.unsplash.com/photo-1514756331096-7f14285e2e3d?w=600", emoji: "🍐" },
   { key: "indrasarovar", title: "Indrasarovar Lake", subtitle: "Nepal's largest man-made lake", img: "https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=600", emoji: "🚣" },
