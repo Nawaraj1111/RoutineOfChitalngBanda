@@ -5,7 +5,7 @@ export const hotels = [
     type: "mid",
     price: 3500,
     rating: 5,
-    phone: "981-3302140",
+    phone: "9815369883",
     features: ["Free Breakfast", "WiFi", "Parking", "Campfire"],
     desc: "First resort in Chitlang (est. 2010). Community-based agro-tourism with pear orchards.",
     emoji: "🌲",
@@ -17,7 +17,7 @@ export const hotels = [
     type: "luxury",
     price: 5500,
     rating: 5,
-    phone: "9851090113",
+    phone: "9815369883",
     features: ["Hot Water", "Private Bath", "Garden", "Restaurant"],
     desc: "The most upscale accommodation in town. Spacious rooms with stunning hill views.",
     emoji: "🏨",
@@ -29,7 +29,7 @@ export const hotels = [
     type: "budget",
     price: 1500,
     rating: 4,
-    phone: "9851162253",
+    phone: "9815369883",
     features: ["Cheese Tour", "Home Cooked", "Farm Stay", "WiFi"],
     desc: "Stay with the family that brought goat cheese to Nepal. Learn from France-trained experts.",
     emoji: "🧀",
@@ -41,7 +41,7 @@ export const hotels = [
     type: "luxury",
     price: 6000,
     rating: 5,
-    phone: "9808117318",
+    phone: "9815369883",
     features: ["Swimming Pool", "Restaurant", "Bar", "Garden"],
     desc: "Located in nearby Tistung with pool and restaurant. Popular among celebrities.",
     emoji: "🏊",
@@ -53,7 +53,7 @@ export const hotels = [
     type: "budget",
     price: 1200,
     rating: 4,
-    phone: "9807278845",
+    phone: "9815369883",
     features: ["Local Food", "Cultural Show", "Clean Rooms", "Guide"],
     desc: "Authentic Newari hospitality with traditional home-cooked meals and cultural immersion.",
     emoji: "🏠",
@@ -65,12 +65,25 @@ export const hotels = [
     type: "mid",
     price: 2800,
     rating: 4,
-    phone: "9845124750",
+    phone: "9815369883",
+    features: ["Valley View", "Balcony", "Room Service", "Parking"],
+    desc: "Perfect for families with panoramic valley views and easy access to hiking trails.",
+    emoji: "⛰️",
+    color: "linear-gradient(135deg, #ffecd2, #fcb69f)"
+  },
+    {
+    id: 6,
+    name: "28 homes chitlang",
+    type: "mid",
+    price: 2500,
+    rating: 4,
+    phone: "9815369883",
     features: ["Valley View", "Balcony", "Room Service", "Parking"],
     desc: "Perfect for families with panoramic valley views and easy access to hiking trails.",
     emoji: "⛰️",
     color: "linear-gradient(135deg, #ffecd2, #fcb69f)"
   }
+
 ];
 
 export const routines = [
