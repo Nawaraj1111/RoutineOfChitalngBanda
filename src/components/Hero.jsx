@@ -8,7 +8,7 @@ export default function Hero() {
       display: 'flex', alignItems: 'center', justifyContent: 'center',
       textAlign: 'center', color: 'white', position: 'relative', overflow: 'hidden', padding: '2rem'
     }}>
-      <div style={{ position: 'absolute', inset: 0, backgroundImage: 'url(https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1920)', backgroundSize: 'cover', backgroundPosition: 'center', opacity: 0.35, zIndex: 0 }} />
+      <div style={{ position: 'absolute', inset: 0, backgroundImage: 'url(/images/chitlangVillage.jpg)', backgroundSize: 'cover', backgroundPosition: 'center', opacity: 0.35, zIndex: 0 }} />
       <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, height: 120, background: 'linear-gradient(to top, #f8f9fa, transparent)', zIndex: 1 }} />
       <div style={{ position: 'relative', zIndex: 2, maxWidth: 750, animation: 'fadeInUp 1s ease' }}>
         <span style={{ display: 'inline-block', background: '#d4a574', color: 'white', padding: '0.4rem 1.2rem', borderRadius: 50, fontSize: '0.8rem', fontWeight: 600, marginBottom: '1.5rem', textTransform: 'uppercase', letterSpacing: 1 }}>
