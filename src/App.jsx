@@ -1,40 +1,26 @@
-import { useState, useEffect } from 'react';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import Stats from './components/Stats';
-import Routine from './components/Routine';
-import Hotels from './components/Hotels';
-import News from './components/News';
-import Attractions from './components/Attractions';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
-import Modal from './components/Modal';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Layout from './components/Layout';
+import Home from './pages/Home';
+import HotelsPage from './pages/HotelsPage';
+import NewsPage from './pages/NewsPage';
+import AttractionsPage from './pages/AttractionsPage';
+import ContactPage from './pages/ContactPage';
+import AboutPage from './pages/AboutPage';
 
 function App() {
-  const [modalKey, setModalKey] = useState(null);
-
-  useEffect(() => {
-    if (modalKey) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
-    return () => { document.body.style.overflow = ''; };
-  }, [modalKey]);
-
   return (
-    <>
-      <Navbar />
-      <Hero />
-      <Stats />
-      <Routine />
-      <Hotels />
-      <News onOpenModal={setModalKey} />
-      <Attractions onOpenModal={setModalKey} />
-      <Contact />
-      <Footer />
-      <Modal modalKey={modalKey} onClose={() => setModalKey(null)} />
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="hotels" element={<HotelsPage />} />
+          <Route path="news" element={<NewsPage />} />
+          <Route path="attractions" element={<AttractionsPage />} />
+          <Route path="contact" element={<ContactPage />} />
+          <Route path="about" element={<AboutPage />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }
 
