@@ -32,8 +32,8 @@ export default function Navbar() {
       transition: 'all 0.3s ease'
     }}>
       <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1rem 2rem' }}>
-        <Link to="/" style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.6rem', fontWeight: 700, color: '#2d5a3d', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-          ⛰️ Chitlang Banda
+        <Link to="/" style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.6rem', fontWeight: 700, color: '#f02d0a', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+          Routine of Chitlang Banda
         </Link>
 
         <ul className="hide-mobile" style={{ display: 'flex', gap: '1.5rem', listStyle: 'none', margin: 0, padding: 0 }}>
